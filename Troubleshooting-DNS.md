@@ -6,13 +6,15 @@ Lors d'un ping vers un domaine le ping n'aboutis pas comme visible ci-dessous :
 
 ![Problem_resolver](https://github.com/user-attachments/assets/fb31725d-46ad-4ebb-9491-d31d6bc4327a)
 
-Un dig est fait pour comprendre quel est le problème venant du résolveurs : 
+Liste des outils : la console des différents serveurs et du client.
+
+## Collecte des symptomes
+
+En utilisant un dig on comprend quel est le problème venant du résolveurs : 
 
 ![verif_problem_resolver](https://github.com/user-attachments/assets/dd5542cc-7cbd-48f9-b4ec-6e8db0e4690f)
 
 Le dig indique un problème venant de la récursion
-
-Liste des outils : la console des différents serveurs et du client.
 
 ## Description du problème 
 
@@ -53,6 +55,11 @@ Les ping vers `woodytoys.lab` eux n'aboutisse pas :
 
 ![Probleme_woodytoys](https://github.com/user-attachments/assets/967f7e78-b141-44b9-b3fc-99043d3a1f6a)
 
+Liste des outils : Wirshark, la console des différents serveurs et du client.
+
+## Collecte des symptomes
+
+
 Un dig direct vers le SOA ne fonctionne pas non plus ce qui indique que le problème pourrais venir du SOA directement : 
 
 ![Dig_problem_SOA](https://github.com/user-attachments/assets/33b80587-19de-4893-bd86-0dbe186bc105)
@@ -62,8 +69,6 @@ en écoutant la discussion entre le résolveur et le SOA lorsqu'on fait un `ping
 ![Probleme_communication_resolveur_SOA](https://github.com/user-attachments/assets/a789e2a1-e04d-433f-801a-b289c4affd3e)
 
 Le problèmes viens donc du SOA.
-
-Liste des outils : Wirshark, la console des différents serveurs et du client.
 
 ## Description du problème 
 
@@ -95,7 +100,6 @@ LE résolveur est fonctionnel car lors d'un ping vers un domaine externe celui-c
 Lors d'un ping vers `www.woodytoys.lab` celui-ci n'aboutit pas car ils sont "inconnus" : 
 
 ![Probleme_woodytoys](https://github.com/user-attachments/assets/eb079250-5853-4f65-ae67-b97e187395d7)
-
 
 ## Collecte des symptomes
 
