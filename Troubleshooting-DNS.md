@@ -24,7 +24,7 @@ En allant dans le fichier named.conf en utilisant la commande `nano /etc/bind/na
 
 ![Problem_recurs_resolver](https://github.com/user-attachments/assets/e068e771-cb16-48a2-a93a-88fd3347a253)
 
-La récursion prend les demandes du réseaux '192.168.1.0/24' or le réseaux nécéssaires est '192.168.0.0/24' comme affichier ci-dessous : 
+La récursion prend les demandes du réseaux `192.168.1.0/24` or le réseaux nécéssaires est `192.168.0.0/24` comme affichier ci-dessous : 
 
 ![preuve_ip_reseau](https://github.com/user-attachments/assets/0cd23b7b-3c75-4a59-98cf-585b330f5541)
 
@@ -32,7 +32,7 @@ Le résolveur ne traitait donc aucune des demandes du réseaux.
 
 ## Proposition de solution 
 
-Pour résoudre le problème il suffit de changer l'ip du réseaux '192.168.1.0/24' en '192.168.0.0/24' dans le fichier 'named.conf' du résolveur : 
+Pour résoudre le problème il suffit de changer l'ip du réseaux `192.168.1.0/24` en `192.168.0.0/24` dans le fichier `named.conf` du résolveur : 
 ![resolution_named_resolveur](https://github.com/user-attachments/assets/b020165b-50ce-44fb-9551-2305abd10a8a)
 
 Les différent dig et ping ensuite fonctionne :
