@@ -2,7 +2,7 @@
 
 ## Identification du problème
 
-Lors d'un ping vers un domaine le ping n'aboutis pas comme visible ci-dessous :
+Lors d'un ping vers un domaine externe le ping n'aboutis pas comme visible ci-dessous :
 
 ![Problem_resolver](https://github.com/user-attachments/assets/fb31725d-46ad-4ebb-9491-d31d6bc4327a)
 
