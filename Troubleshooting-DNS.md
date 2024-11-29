@@ -16,7 +16,7 @@ Un dig est fait pour comprendre quel est le problème venant du résolveurs :
 
 Le dig indique un problème venant de la récursion
 
-Liste des outils : les consoles des différents serveurs et du client.
+Liste des outils : la console des différents serveurs et du client.
 
 ## Description du problème 
 
