@@ -8,7 +8,7 @@ Lors d'un ping vers un domaine externe le ping n'aboutis pas comme visible ci-de
 
 ## Collecte des symptomes
 
-En utilisant un dig on comprend quel est le problème venant du résolveurs : 
+En utilisant un dig on comprend que le problème viens du résolveurs : 
 
 ![verif_problem_resolver](https://github.com/user-attachments/assets/dd5542cc-7cbd-48f9-b4ec-6e8db0e4690f)
 
