@@ -33,6 +33,7 @@ Le résolveur ne traitait donc aucune des demandes du réseaux.
 ## Proposition de solution 
 
 Pour résoudre le problème il suffit de changer l'ip du réseaux `192.168.1.0/24` en `192.168.0.0/24` dans le fichier `named.conf` du résolveur : 
+
 ![resolution_named_resolveur](https://github.com/user-attachments/assets/b020165b-50ce-44fb-9551-2305abd10a8a)
 
 Les différent dig et ping ensuite fonctionne :
