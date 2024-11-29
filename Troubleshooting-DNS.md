@@ -14,7 +14,7 @@ En utilisant un dig on comprend que le problème viens du résolveurs :
 
 Le dig indique un problème venant de la récursion
 
-**Liste des outils :** la console des différents serveurs et du client.
+**Liste des outils :** ping.
 
 ## Description du problème 
 
@@ -61,13 +61,11 @@ Un dig direct vers le SOA ne fonctionne pas non plus ce qui indique que le probl
 
 ![Dig_problem_SOA](https://github.com/user-attachments/assets/33b80587-19de-4893-bd86-0dbe186bc105)
 
-en écoutant la discussion entre le résolveur et le SOA lorsqu'on fait un `ping www.woodytoys.lab` on remarque que le résolveur connais bien l'addresse du SOA mais que le SOA lui répond que le port est inateignable : 
+En consultant une empreinte wireshark entre le résolveur et le SOA lorsqu'on fait un `ping www.woodytoys.lab` on remarque que le résolveur connais bien l'addresse du SOA mais que le SOA lui répond que le port est inateignable : 
 
 ![Probleme_communication_resolveur_SOA](https://github.com/user-attachments/assets/a789e2a1-e04d-433f-801a-b289c4affd3e)
 
-Le problèmes viens donc du SOA.
-
-**Liste des outils :** Wirshark, la console des différents serveurs et du client.
+**Liste des outils :** Wirshark, ping.
 
 ## Description du problème 
 
@@ -114,7 +112,7 @@ En consultant une empreinte wireshark entre le résolveur et le client on se ren
 
 ![probleme_communication_resolveur_SOA](https://github.com/user-attachments/assets/b27c9330-0df5-4bd4-b1f1-39ce913c5cc9)
 
-**Liste des outils :** Wirshark, la console des différents serveurs et du client.
+**Liste des outils :** Wirshark, ping.
 
 ## Description du problème 
 
