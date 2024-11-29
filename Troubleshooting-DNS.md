@@ -4,16 +4,15 @@
 
 
 
-###Quels outils d'investigation sont intéressants dans cette situation ? Pour chacun d'eux : 
+## Quels outils d'investigation sont intéressants dans cette situation ? Pour chacun d'eux : 
 
 
 
 Liste des outils : 
 
-##Description du problème 
+## Description du problème 
 
 
 
-##Proposition de solution 
-
+## Proposition de solution 
 
