@@ -6,8 +6,6 @@ Lors d'un ping vers un domaine externe le ping n'aboutis pas comme visible ci-de
 
 ![Problem_resolver](https://github.com/user-attachments/assets/fb31725d-46ad-4ebb-9491-d31d6bc4327a)
 
-Liste des outils : la console des différents serveurs et du client.
-
 ## Collecte des symptomes
 
 En utilisant un dig on comprend quel est le problème venant du résolveurs : 
@@ -15,6 +13,8 @@ En utilisant un dig on comprend quel est le problème venant du résolveurs :
 ![verif_problem_resolver](https://github.com/user-attachments/assets/dd5542cc-7cbd-48f9-b4ec-6e8db0e4690f)
 
 Le dig indique un problème venant de la récursion
+
+**Liste des outils :** la console des différents serveurs et du client.
 
 ## Description du problème 
 
@@ -55,10 +55,7 @@ Les ping vers `woodytoys.lab` eux n'aboutisse pas :
 
 ![Probleme_woodytoys](https://github.com/user-attachments/assets/967f7e78-b141-44b9-b3fc-99043d3a1f6a)
 
-Liste des outils : Wirshark, la console des différents serveurs et du client.
-
 ## Collecte des symptomes
-
 
 Un dig direct vers le SOA ne fonctionne pas non plus ce qui indique que le problème pourrais venir du SOA directement : 
 
@@ -69,6 +66,8 @@ en écoutant la discussion entre le résolveur et le SOA lorsqu'on fait un `ping
 ![Probleme_communication_resolveur_SOA](https://github.com/user-attachments/assets/a789e2a1-e04d-433f-801a-b289c4affd3e)
 
 Le problèmes viens donc du SOA.
+
+**Liste des outils :** Wirshark, la console des différents serveurs et du client.
 
 ## Description du problème 
 
@@ -93,7 +92,7 @@ Après avoir cela les demandes sont traitée par le SOA et le domaine `woodytoys
 
 ## Identification du problème
 
-LE résolveur est fonctionnel car lors d'un ping vers un domaine externe celui-ci aboutis : 
+Le résolveur est fonctionnel car lors d'un ping vers un domaine externe celui-ci aboutis : 
 
 ![Preuve_resolveur_fonctionnel](https://github.com/user-attachments/assets/4eda518a-2a1c-4e06-9fe3-e8823423cc43)
 
@@ -114,6 +113,8 @@ Cependant lors d'un dig vers le SOA celui-ci fonctionne sans erreur :
 En consultant une empreinte wireshark entre le résolveur et le client on se rend compte que le résolveur ne connais pas `www.woodytoys.lab` :
 
 ![probleme_communication_resolveur_SOA](https://github.com/user-attachments/assets/b27c9330-0df5-4bd4-b1f1-39ce913c5cc9)
+
+**Liste des outils :** Wirshark, la console des différents serveurs et du client.
 
 ## Description du problème 
 
