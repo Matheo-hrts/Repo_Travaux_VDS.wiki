@@ -47,7 +47,7 @@ Les différent dig et ping ensuite fonctionne :
 
 ## Identification du problème
 
-Le résolveur fonctionne car un ping vers un domaine externe fonctionne comme visible ci dessous : 
+Les ping vers un domaine externe aboutissent : 
 
 ![Preuve_resolveur_fonctionnel](https://github.com/user-attachments/assets/497830e2-7b65-4a1b-a738-5408f990ce38)
 
@@ -69,7 +69,7 @@ En consultant une empreinte wireshark entre le résolveur et le SOA lorsqu'on fa
 
 ## Description du problème 
 
-De le fichier fichier `named.conf` du SOA ouvert avec la commande `nano /etc/bind/named.conf` on remarque que le SOA n'écoute que son loopback ce qui empèche les requète d'aboutir : 
+Dans le fichier `named.conf` du SOA ouvert avec la commande `nano /etc/bind/named.conf` on remarque que le SOA n'écoute que son loopback ce qui empèche les requète d'aboutir : 
 
 ![Probleme_lisen_SOA](https://github.com/user-attachments/assets/ecc33936-7f1e-41ea-9260-3b8f605f9193)
 
@@ -90,11 +90,11 @@ Après avoir cela les demandes sont traitée par le SOA et le domaine `woodytoys
 
 ## Identification du problème
 
-Le résolveur est fonctionnel car lors d'un ping vers un domaine externe celui-ci aboutis : 
+Les ping vers un domaine externe aboutissent : 
 
 ![Preuve_resolveur_fonctionnel](https://github.com/user-attachments/assets/4eda518a-2a1c-4e06-9fe3-e8823423cc43)
 
-Lors d'un ping vers `www.woodytoys.lab` celui-ci n'aboutit pas car ils sont "inconnus" : 
+Cependant, lors d'un ping vers `www.woodytoys.lab` celui-ci n'aboutit pas car ils est "inconnu" : 
 
 ![Probleme_woodytoys](https://github.com/user-attachments/assets/eb079250-5853-4f65-ae67-b97e187395d7)
 
@@ -116,7 +116,7 @@ En consultant une empreinte wireshark entre le résolveur et le client on se ren
 
 ## Description du problème 
 
-De le fichier fichier `named.conf` du résolveur ouvert avec la commande `nano /etc/bind/named.conf` on remarque que les zones du SOA ne sont pas indiquée dans le résolveur : 
+Dans le fichier `named.conf` du résolveur ouvert avec la commande `nano /etc/bind/named.conf` on remarque que les zones du SOA ne sont pas indiquée dans le résolveur : 
 
 ![zone_manquante](https://github.com/user-attachments/assets/29e8f260-d78d-4e0c-9a3c-fc4a21bcf249)
 
@@ -124,7 +124,7 @@ Par conséquant le résolveur ne saurais trouver la zone `woodytoys.lab`.
 
 ## Proposition de solution 
 
-Pour résouldre cela ils suffit d'indiquer les zones le `named.conf` du résolveur comme ci-dessous : 
+Pour résoudre cela ils suffit d'indiquer les zones le `named.conf` du résolveur comme ci-dessous : 
 
 ![Solution_ajout_zone](https://github.com/user-attachments/assets/82152ac2-4f69-4412-a2ad-6ae51cdb6da2)
 
