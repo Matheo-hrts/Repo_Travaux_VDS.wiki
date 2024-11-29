@@ -39,5 +39,35 @@ Pour résoudre le problème il suffit de changer l'ip du réseaux `192.168.1.0/2
 Les différent dig et ping ensuite fonctionne :
 
 ![preuve_fonctionnement1](https://github.com/user-attachments/assets/c743f529-d988-422f-880e-178f4e19966d)
+
 ![preuve_fonctionnement2](https://github.com/user-attachments/assets/be98ee52-fe75-4f9c-acec-343bd9f6a18a)
+
 ![preuve_fonctionnement3](https://github.com/user-attachments/assets/27e1aa2a-8599-469d-b3b8-b7e8212ee150)
+
+
+# Situation 2 :
+
+## Identification du problème
+
+
+
+## Description du problème 
+
+
+
+## Proposition de solution 
+
+
+
+# Situation 3 :
+
+## Identification du problème
+
+
+
+## Description du problème 
+
+
+
+## Proposition de solution 
+
