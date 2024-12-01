@@ -12,7 +12,7 @@ L'implémentation de la classe fraction est disponible [ici](https://github.com/
 
 # TP09 Test
 
-Pycharm indique que le code coverage est de 97% comme l'indique le screenshot ci-dessous :
+Pycharm indique que le code coverage est de 97% ce qui confirme que les tests sont complet comme l'indique le screenshot ci-dessous :
 
 ![coverage_pycharm](https://github.com/user-attachments/assets/40a055e5-897e-4471-a9fe-67d41100efd1)
 
