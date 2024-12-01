@@ -1,0 +1,43 @@
+# TP07 Fraction
+
+L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py) la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée.
+
+# TP09 Test
+
+| Méthodes | Fraction | Sortie |
+| ---- | ----- | ---- |
+| __init__() | Fraction(2,3) | Fraction(2,3) |
+|  | Fraction(2,0) | ValueError |
+|  | Fraction(2.0,3) | TypeError |
+|  | Fraction(2,3.0) | TypeError |
+| __str__() | Fraction(2,3) | '2/3' |
+| as_mixed_number() | Fraction(2,3) | 'la fonction est propre et ne peux pas etre convertie en nombre mixte' |
+|  | Fraction(7,3) | '2*1/3' |
+| __add__() | Fraction(2,3) + Fraction(3,2) | Fraction(13,6) |
+|  | Fraction(2,3) + 2 | Fraction(8,2) |
+| __sub__() | Fraction(2,3) - Fraction(3,2) | Fraction(-5,6) |
+|  | Fraction(2,3) - 2 | Fraction(-4,3) |
+| __mul__() | Fraction(2,3) * Fraction(3,2) | Fraction(1,1) |
+|  | Fraction(2,3) * 2 | Fraction(4,3) |
+| __truediv__() | Fraction(2,3) / Fraction(3,2) | Fraction(4,9) |
+|  | Fraction(2,3) / 2 | Fraction(1,3) |
+|  | Fraction(2,3) / Fraction(0,2) | ValueError |
+| __pow__() | Fraction(2,3) ** Fraction(3,2) | Fraction(2,5) |
+|  | Fraction(2,3) ** 2 | Fraction(4,9) |
+| __eq__() | Fraction(2,3) == Fraction(3,2) | False |
+|  | Fraction(2,3) == Fraction(4,6) | True |
+|  | Fraction(2,3) == 2 | False |
+|  | Fraction(2,1) == 2 | True |
+| __float__() | Fraction(2,3) | 0,666666666... |
+| is_zero() | Fraction(2,3).is_zero() | False |
+|  | Fraction(0,5).is_zero() | True |
+| is_integer() | Fraction(2,3).is_integer() | False |
+|  | Fraction(8,4).is_integer() | True |
+| is_proper() | Fraction(3,2).is_proper() | False |
+|  | Fraction(2,3).is_proper() | True |
+| is_unit() | Fraction(2,3).is_unit() | False |
+|  | Fraction(2,4).is_unit() | True |
+| is_adjacent_to() | Fraction(2,3).is_adjacent_to(Fraction(5,4)) | False |
+|  | Fraction(3,4).is_adjacent_to(Fraction(5,4)) | True |
+|  | Fraction(2,3).is_adjacent_to(2) | False |
+|  | Fraction(2,1).is_adjacent_to(Fraction(1)) | True |
