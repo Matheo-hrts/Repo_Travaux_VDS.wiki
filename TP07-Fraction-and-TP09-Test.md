@@ -1,10 +1,10 @@
 # TP07 Fraction
 
-L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py) la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée. Un simple script pour voir toute les méthodes fonctionner est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/main.py).
+L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py), la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée. Un simple script pour essayer toutes les méthodes est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/main.py).
 
 # TP09 Test
 
-Pycharm inique que le code coverage est de 97% comme l'indique le screenshot ci-dessous :
+Pycharm indique que le code coverage est de 97% comme l'indique le screenshot ci-dessous :
 
 ![code_coverage_pycharm](https://github.com/user-attachments/assets/ef990db0-d6cc-4168-824d-d1b60bdc8c52)
 
@@ -12,7 +12,7 @@ Lors du lancement du fichier script de test trouvable [ici](https://github.com/M
 
 ![output_script_test](https://github.com/user-attachments/assets/a3002164-9e57-4d5e-8720-bd2042ec7445)
 
-Voici un tableau indiquant les différent test ansi que l'output attendu du script de test : 
+Voici un tableau indiquant les différents test ainsi que l'output attendue du script de test : 
 
 
 | Méthodes          | Fraction                                      | Sortie                                                                    |
