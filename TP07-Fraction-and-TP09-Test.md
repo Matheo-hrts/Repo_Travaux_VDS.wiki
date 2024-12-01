@@ -14,11 +14,12 @@ L'implémentation de la classe fraction est disponible [ici](https://github.com/
 
 Pycharm indique que le code coverage est de 97% comme l'indique le screenshot ci-dessous :
 
-![code_coverage_pycharm](https://github.com/user-attachments/assets/ef990db0-d6cc-4168-824d-d1b60bdc8c52)
+![coverage_pycharm](https://github.com/user-attachments/assets/40a055e5-897e-4471-a9fe-67d41100efd1)
+
 
 Lors du lancement du fichier script de test trouvable [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP09_test_Fraction.py) la console affiche ceci : 
 
-![output_script_test](https://github.com/user-attachments/assets/a3002164-9e57-4d5e-8720-bd2042ec7445)
+![output_test](https://github.com/user-attachments/assets/7e4995ff-237a-4370-8c3f-ca5a9152ed03)
 
 Voici un tableau indiquant les différents test ainsi que l'output attendue du script de test : 
 
