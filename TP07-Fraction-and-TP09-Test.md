@@ -47,32 +47,32 @@ Voici un tableau indiquant les différents test ainsi que l'output attendue du s
 |                     | Fraction(-8,13) + Fraction(186, 3823)         		| Fraction(-28166,49699)                                                    |
 |                     | Fraction(-8,13) + 2		              		| Fraction(18,13)	                                                    |
 |                     | Fraction(4,2) + 4		              		| Fraction(6,1)	                                                            |
-|                     | Fraction(186, 3823) + 8		              		| Fraction(30770,3823)	                                                    |
+|                     | Fraction(186,3823) + 8		              		| Fraction(30770,3823)	                                                    |
 |                     | Fraction(-8,13) + 1592		              		| Fraction(20688,13)	                                                    |
 | `__sub__()`         | Fraction(-8,13) - Fraction(4,2)               		| Fraction(-34,13)                                                          |
-|                     | Fraction(4,2) - Fraction(186, 3823)           		| Fraction(7460,3823)                                                       |
-|                     | Fraction(-8,13) - Fraction(186, 3823)        		| Fraction(-33002,49699)                                                    |
+|                     | Fraction(4,2) - Fraction(186,3823)           		| Fraction(7460,3823)                                                       |
+|                     | Fraction(-8,13) - Fraction(186,3823)        		| Fraction(-33002,49699)                                                    |
 |                     | Fraction(-8,13) - 2		              		| Fraction(-34,13)	                                                    |
 |                     | Fraction(4,2) - 4		              		| Fraction(-2,1)	                                                    |
-|                     | Fraction(186, 3823) - 8		              		| Fraction(-30398,3823)	                                                    |
+|                     | Fraction(186,3823) - 8		              		| Fraction(-30398,3823)	                                                    |
 |                     | Fraction(-8,13) - 1592		              		| Fraction(-20704,13)	                                                    |
 | `__mul__()`         | Fraction(-8,13) * Fraction(4,2)               		| Fraction(-16,13)                                                          |
-|                     | Fraction(4,2) * Fraction(186, 3823)           		| Fraction(372,3823)                                                        |
-|                     | Fraction(-8,13) * Fraction(186, 3823)         		| Fraction(-1488,49699)                                                     |
+|                     | Fraction(4,2) * Fraction(186,3823)           		| Fraction(372,3823)                                                        |
+|                     | Fraction(-8,13) * Fraction(186,3823)         		| Fraction(-1488,49699)                                                     |
 |                     | Fraction(-8,13) * 2		              		| Fraction(-16,13)	                                                    |
 |                     | Fraction(4,2) * 4		              		| Fraction(8,1)	                                                            |
-|                     | Fraction(186, 3823) * 8		              		| Fraction(1488,3823)	                                                    |
+|                     | Fraction(186,3823) * 8		              		| Fraction(1488,3823)	                                                    |
 |                     | Fraction(-8,13) * 1592		              		| Fraction(-12736,13)	                                                    |
 | `__truediv__()`     | Fraction(-8,13) / Fraction(4,2)               		| Fraction(-4,13)                                                           |
-|                     | Fraction(4,2) / Fraction(186, 3823)           		| Fraction(3823,93)                                                         |
-|                     | Fraction(-8,13) / Fraction(186, 3823)         		| Fraction(-15292,1209)                                                     |
+|                     | Fraction(4,2) / Fraction(186,3823)           		| Fraction(3823,93)                                                         |
+|                     | Fraction(-8,13) / Fraction(186,3823)         		| Fraction(-15292,1209)                                                     |
 |                     | Fraction(-8,13) / 2		              		| Fraction(-4,13)	                                             	    |
 |                     | Fraction(4,2) / 4		              		| Fraction(1,2)	                                                            |
-|                     | Fraction(186, 3823) / 8		             		| Fraction(93,15292)	                                                    |
+|                     | Fraction(186,3823) / 8		             		| Fraction(93,15292)	                                                    |
 |                     | Fraction(-8,13) / 1592		              		| Fraction(-1,2587)	                                                    |
 |                     | Fraction(-8,13) / Fraction(0,2)	              		| ValueError		                                                    |
 | `__pow__()`         | Fraction(-8,13) ** Fraction(4,2)              		| Fraction(64,169)                                                          |
-|                     | Fraction(4,2) ** Fraction(186, 3823)          		| Fraction(1,1)		                                                    |
+|                     | Fraction(4,2) ** Fraction(186,3823)          		| Fraction(1,1)		                                                    |
 |                     | Fraction(-8,13) ** 2		              		| Fraction(64,169)		                                            |
 |                     | Fraction(4,2) ** 4		              		| Fraction(16,1)		                                            |
 | `__eq__()`          | Fraction(2,3) == Fraction(4,2)                		| False                                                                     |
@@ -99,10 +99,10 @@ Voici un tableau indiquant les différents test ainsi que l'output attendue du s
 |                     | Fraction(55,5).is_proper()                    		| False                                                                     |
 | `is_unit()`         | Fraction(2,12).is_unit()                      		| True                                                                      |
 |                     | Fraction(4,2).is_unit()                       		| False                                                                     |
-|                     | Fraction(186, 3823).is_unit()                 		| False                                                                     |
+|                     | Fraction(186,3823).is_unit()                 		| False                                                                     |
 |                     | Fraction(55,5).is_unit()                      		| False                                                                     |
 | `is_adjacent_to()`  | Fraction(2,12).is_adjacent_to(Fraction(6,12))   	| True                                                                      |
-|                     | Fraction(6,12).is_adjacent_to(Fraction(186, 3823))   	| False                                                                     |
-|                     | Fraction(186,3823).is_adjacent_to(Fraction(55, 5))	| False                                                                     |
+|                     | Fraction(6,12).is_adjacent_to(Fraction(186,3823))   	| False                                                                     |
+|                     | Fraction(186,3823).is_adjacent_to(Fraction(55,5))	| False                                                                     |
 |                     | Fraction(55,5).is_adjacent_to(Fraction(2,12))   	| False                                                                     |
 |                     | Fraction(55,5).is_adjacent_to(12)	      		| True                                                                      |
