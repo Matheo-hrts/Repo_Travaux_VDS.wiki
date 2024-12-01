@@ -23,40 +23,85 @@ Lors du lancement du fichier script de test trouvable [ici](https://github.com/M
 Voici un tableau indiquant les différents test ainsi que l'output attendue du script de test : 
 
 
-| Méthodes          | Fraction                                      | Sortie                                                                    |
-| ------------------- | --------------------------------------------- | ------------------------------------------------------------------------- |
-| `__init__()`        | Fraction(2,3)                                 | Fraction(2,3)                                                             |
-|                     | Fraction(2,0)                                 | ValueError                                                                |
-|                     | Fraction(2.0,3)                               | TypeError                                                                 |
-|                     | Fraction(2,3.0)                               | TypeError                                                                 |
-| `__str__()`         | Fraction(2,3)                                 | '2/3'                                                                     |
-| `as_mixed_number()` | Fraction(2,3)                                 | 'la fonction est propre et ne peux pas etre convertie en nombre mixte'    |
-|                     | Fraction(7,3)                                 | '2*1/3'                                                                   |
-| `__add__()`         | Fraction(2,3) + Fraction(3,2)                 | Fraction(13,6)                                                            |
-|                     | Fraction(2,3) + 2                             | Fraction(8,2)                                                             |
-| `__sub__()`         | Fraction(2,3) - Fraction(3,2)                 | Fraction(-5,6)                                                            |
-|                     | Fraction(2,3) - 2                             | Fraction(-4,3)                                                            |
-| `__mul__()`         | Fraction(2,3) * Fraction(3,2)                 | Fraction(1,1)                                                             |
-|                     | Fraction(2,3) * 2                             | Fraction(4,3)                                                             |
-| `__truediv__()`     | Fraction(2,3) / Fraction(3,2)                 | Fraction(4,9)                                                             |
-|                     | Fraction(2,3) / 2                             | Fraction(1,3)                                                             |
-|                     | Fraction(2,3) / Fraction(0,2)                 | ValueError                                                                |
-| `__pow__()`         | Fraction(2,3) ** Fraction(3,2)                | Fraction(2,5)                                                             |
-|                     | Fraction(2,3) ** 2                            | Fraction(4,9)                                                             |
-| `__eq__()`          | Fraction(2,3) == Fraction(3,2)                | False                                                                     |
-|                     | Fraction(2,3) == Fraction(4,6)                | True                                                                      |
-|                     | Fraction(2,3) == 2                            | False                                                                     |
-|                     | Fraction(2,1) == 2                            | True                                                                      |
-| `__float__()`       | Fraction(2,3)                                 | 0,666666666...                                                            |
-| `is_zero()`         | Fraction(2,3).is_zero()                       | False                                                                     |
-|                     | Fraction(0,5).is_zero()                       | True                                                                      |
-| `is_integer()`      | Fraction(2,3).is_integer()                    | False                                                                     |
-|                     | Fraction(8,4).is_integer()                    | True                                                                      |
-| `is_proper()`       | Fraction(3,2).is_proper()                     | False                                                                     |
-|                     | Fraction(2,3).is_proper()                     | True                                                                      |
-| `is_unit()`         | Fraction(2,3).is_unit()                       | False                                                                     |
-|                     | Fraction(2,4).is_unit()                       | True                                                                      |
-| `is_adjacent_to()`  | Fraction(2,3).is_adjacent_to(Fraction(5,4))   | False                                                                     |
-|                     | Fraction(3,4).is_adjacent_to(Fraction(5,4))   | True                                                                      |
-|                     | Fraction(2,3).is_adjacent_to(2)               | False                                                                     |
-|                     | Fraction(2,1).is_adjacent_to(Fraction(1))     | True                                                                      |
+| Méthodes            | Fraction                                      		| Sortie                                                                    |
+| ------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `__init__()`        | Fraction(2,3)                                 		| Fraction(2,3)                                                             |
+|		      | Fraction(8,13)				      		| Fraction(8,13)						            |
+|		      | Fraction(54,22)				      		| Fraction(54,22)							    |
+|		      | Fraction(186,3823)			      		| Fraction(186,3823)							    |
+|		      | Fraction(2,0)			              		| ValueError								    |
+|		      | Fraction(2.0,3)			              		| TypeError								    |
+|		      | Fraction(2,3.0)			              		| TypeError								    |
+| `__str__()`         | Fraction(-2,3)                                		| '-2/3'                                                                    |
+|		      | Fraction(8,13)				      		| '8/13'								    |
+|		      | Fraction(54,22)				      		| '27/11'								    |
+|		      | Fraction(186,3823)			      		| '18/3823'								    |
+| `as_mixed_number()` | Fraction(2,3)                                 		| 'la fonction est propre et ne peux pas etre convertie en nombre mixte'    |
+|		      | Fraction(-8,13)				      		| 'la fonction est propre et ne peux pas etre convertie en nombre mixte'    |
+|		      | Fraction(186,3823)			      		| 'la fonction est propre et ne peux pas etre convertie en nombre mixte'    |
+|                     | Fraction(54,22)                              		| '2*10/22'                                                                 |
+|		      | Fraction(901,2)				      		| '450*1/2'							            |
+| `__add__()`         | Fraction(-8,13) + Fraction(4,2)               		| Fraction(18,13)                                                           |
+|                     | Fraction(4,2) + Fraction(186, 3823)           		| Fraction(7832,3823)                                                       |
+|                     | Fraction(-8,13) + Fraction(186, 3823)         		| Fraction(-28166,49699)                                                    |
+|                     | Fraction(-8,13) + 2		              		| Fraction(18,13)	                                                    |
+|                     | Fraction(4,2) + 4		              		| Fraction(6,1)	                                                            |
+|                     | Fraction(186, 3823) + 8		              		| Fraction(30770,3823)	                                                    |
+|                     | Fraction(-8,13) + 1592		              		| Fraction(20688,13)	                                                    |
+| `__sub__()`         | Fraction(-8,13) - Fraction(4,2)               		| Fraction(-34,13)                                                          |
+|                     | Fraction(4,2) - Fraction(186, 3823)           		| Fraction(7460,3823)                                                       |
+|                     | Fraction(-8,13) - Fraction(186, 3823)        		| Fraction(-33002,49699)                                                    |
+|                     | Fraction(-8,13) - 2		              		| Fraction(-34,13)	                                                    |
+|                     | Fraction(4,2) - 4		              		| Fraction(-2,1)	                                                    |
+|                     | Fraction(186, 3823) - 8		              		| Fraction(-30398,3823)	                                                    |
+|                     | Fraction(-8,13) - 1592		              		| Fraction(-20704,13)	                                                    |
+| `__mul__()`         | Fraction(-8,13) * Fraction(4,2)               		| Fraction(-16,13)                                                          |
+|                     | Fraction(4,2) * Fraction(186, 3823)           		| Fraction(372,3823)                                                        |
+|                     | Fraction(-8,13) * Fraction(186, 3823)         		| Fraction(-1488,49699)                                                     |
+|                     | Fraction(-8,13) * 2		              		| Fraction(-16,13)	                                                    |
+|                     | Fraction(4,2) * 4		              		| Fraction(8,1)	                                                            |
+|                     | Fraction(186, 3823) * 8		              		| Fraction(1488,3823)	                                                    |
+|                     | Fraction(-8,13) * 1592		              		| Fraction(-12736,13)	                                                    |
+| `__truediv__()`     | Fraction(-8,13) / Fraction(4,2)               		| Fraction(-4,13)                                                           |
+|                     | Fraction(4,2) / Fraction(186, 3823)           		| Fraction(3823,93)                                                         |
+|                     | Fraction(-8,13) / Fraction(186, 3823)         		| Fraction(-15292,1209)                                                     |
+|                     | Fraction(-8,13) / 2		              		| Fraction(-4,13)	                                             	    |
+|                     | Fraction(4,2) / 4		              		| Fraction(1,2)	                                                            |
+|                     | Fraction(186, 3823) / 8		             		| Fraction(93,15292)	                                                    |
+|                     | Fraction(-8,13) / 1592		              		| Fraction(-1,2587)	                                                    |
+|                     | Fraction(-8,13) / Fraction(0,2)	              		| ValueError		                                                    |
+| `__pow__()`         | Fraction(-8,13) ** Fraction(4,2)              		| Fraction(64,169)                                                          |
+|                     | Fraction(4,2) ** Fraction(186, 3823)          		| Fraction(1,1)		                                                    |
+|                     | Fraction(-8,13) ** 2		              		| Fraction(64,169)		                                            |
+|                     | Fraction(4,2) ** 4		              		| Fraction(16,1)		                                            |
+| `__eq__()`          | Fraction(2,3) == Fraction(4,2)                		| False                                                                     |
+|		      | Fraction(4,2) == Fraction(4,6)                		| False                                                                     |
+|		      | Fraction(2,3) == Fraction(4,6)                		| True                                                                      |
+|		      | Fraction(2,3) == Fraction(2,3)                		| True                                                                      |
+|		      | Fraction(2,3) == 4	                      		| False                                                                     |
+|		      | Fraction(4,2) == 2  		              		| True                                                                      |
+|		      | Fraction(4,6) == 8	                      		| False                                                                     |
+| `__float__()`       | Fraction(-8,12)                               		| 0,666666666...                                                            |
+|		      | Fraction(4,2)                                 		| 2	                                                                    |
+|		      | Fraction(100,1000)                            		| 0,1	                                                                    |
+| `is_zero()`         | Fraction(0,13).is_zero()                      		| True                                                                      |
+|                     | Fraction(4,2).is_zero()                       		| False                                                                     |
+|                     | Fraction(186,3823).is_zero()                  		| False                                                                     |
+|                     | Fraction(0).is_zero()                         		| True                                                                      |
+| `is_integer()`      | Fraction(2,13).is_integer()                   		| False                                                                     |
+|                     | Fraction(4,2).is_integer()                   		| True                                                                      |
+|                     | Fraction(186,3823).is_integer()               		| False                                                                     |
+|                     | Fraction(55,5).is_integer()                   		| True                                                                      |
+| `is_proper()`       | Fraction(2,13).is_proper()                   		| True                                                                      |
+|                     | Fraction(4,2).is_proper()                     		| False                                                                     |
+|                     | Fraction(186,3823).is_proper()                		| True                                                                      |
+|                     | Fraction(55,5).is_proper()                    		| False                                                                     |
+| `is_unit()`         | Fraction(2,13).is_unit()                      		| True                                                                      |
+|                     | Fraction(4,2).is_unit()                       		| False                                                                     |
+|                     | Fraction(186, 3823).is_unit()                 		| False                                                                     |
+|                     | Fraction(55,5).is_unit()                      		| False                                                                     |
+| `is_adjacent_to()`  | Fraction(2,12).is_adjacent_to(Fraction(6,12))   	| True                                                                      |
+|                     | Fraction(6,12).is_adjacent_to(Fraction(186, 3823))   	| False                                                                     |
+|                     | Fraction(186,3823).is_adjacent_to(Fraction(55, 5))	| False                                                                     |
+|                     | Fraction(55,5).is_adjacent_to(Fraction(2,12))   	| False                                                                     |
+|                     | Fraction(55,5).is_adjacent_to(12)	      		| True                                                                      |
