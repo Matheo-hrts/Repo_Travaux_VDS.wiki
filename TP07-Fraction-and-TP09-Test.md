@@ -1,6 +1,6 @@
 # TP07 Fraction
 
-L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py) la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée.
+L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py) la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée. Un simple script pour voir toute les méthodes fonctionner est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/main.py).
 
 # TP09 Test
 
