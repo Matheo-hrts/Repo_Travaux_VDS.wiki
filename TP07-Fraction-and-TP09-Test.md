@@ -97,7 +97,7 @@ Voici un tableau indiquant les différents test ainsi que l'output attendue du s
 |                     | Fraction(4,2).is_proper()                     		| False                                                                     |
 |                     | Fraction(186,3823).is_proper()                		| True                                                                      |
 |                     | Fraction(55,5).is_proper()                    		| False                                                                     |
-| `is_unit()`         | Fraction(2,13).is_unit()                      		| True                                                                      |
+| `is_unit()`         | Fraction(2,12).is_unit()                      		| True                                                                      |
 |                     | Fraction(4,2).is_unit()                       		| False                                                                     |
 |                     | Fraction(186, 3823).is_unit()                 		| False                                                                     |
 |                     | Fraction(55,5).is_unit()                      		| False                                                                     |
