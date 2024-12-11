@@ -1,0 +1,15 @@
+# Script perso
+
+Le script est disponible 
+
+## SMART
+
+**Spécifique** : Le script permet de fusionner des fichier CSV de même format en un seul, il permet d'en écrire de nouveau, il permet de lire un fichier CSV sur base de ce même format, il permet aussi de trier sur l'une des colonne et de choisir d'exporter ce tri dans un nouveau fichier.
+
+**Mesurable** : Le scripte doit être capable de fusionner tout les fichier CSV d'un même dossier.
+
+**Atteignable** : Le script des codés en python avec l'utilisation de la bibliothèque CSV et OS.
+
+**Réaliste** : Le script ne lis, écrit, fusionne et trie que les fichier ayant exclusivement les colonne `name`, `quantity`, `price`, `category`.
+
+**Temporel** : Le développement est fini d'ici le 12 décembre 2024.
