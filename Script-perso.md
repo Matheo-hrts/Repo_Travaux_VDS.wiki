@@ -1,5 +1,3 @@
-# Script perso
-
 **Nom** : Hertmans
 
 **Prénom** : Mathéo
