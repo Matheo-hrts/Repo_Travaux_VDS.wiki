@@ -6,7 +6,7 @@
 
 Le script est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/Script_perso/script_csv.py)
 
-## SMART
+# SMART
 
 **Spécifique** : Le script permet de fusionner des fichier CSV de même format en un seul, il permet d'en écrire de nouveau, il permet de lire un fichier CSV sur base de ce même format, il permet aussi de trier sur l'une des colonne et de choisir d'exporter ce tri dans un nouveau fichier.
 
@@ -18,7 +18,7 @@ Le script est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/b
 
 **Temporel** : Le développement est fini d'ici le 12 décembre 2024.
 
-## Rapport sur l'utilisation de l'IA
+# Rapport sur l'utilisation de l'IA
 
 Pour m'épauler dans la construction de ce code j'ai utilisé ChatGPT l'IA LLM de OpenAI qui m'a principalement aider pour l'écriture de la fonction qui fusionne les différent fichier CSV se trouvant dans un même dossier ainsi que pour la fonction qui permet de trier le fichier fusionné sur base d'une colonne et il m'a aussi aider pour écrire les spécifications. 
 
