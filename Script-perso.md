@@ -10,15 +10,14 @@ Le README.md est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VD
 
 # SMART
 
-**Spécifique** : Le script permet de fusionner des fichier CSV de même format en un seul, il permet d'en écrire de nouveau, il permet de lire un fichier CSV sur base de ce même format, il permet aussi de trier sur l'une des colonne et de choisir d'exporter ce tri dans un nouveau fichier.
+Ce code consiste en un cours programme qui a pour but de pouvoir lire/écrire/fusionner/trier des fichier CSV pour ce faire une classe ``file_csv()`` a été créer avec plusieurs méthode chacunes faisant une des actions mentionnée plus tôt et une dernière méthode pour pouvoir choisir ce qu'on compte faire. Les différentes méthodes sont les suivant : 
 
-**Mesurable** : Le scripte doit être capable de fusionner tout les fichier CSV d'un même dossier.
-
-**Atteignable** : Le script des codés en python avec l'utilisation de la bibliothèque CSV et OS.
-
-**Réaliste** : Le script ne lis, écrit, fusionne et trie que les fichier ayant exclusivement les colonne `name`, `quantity`, `price`, `category`.
-
-**Temporel** : Le développement est fini d'ici le 12 décembre 2024.
+- write_csv : qui consiste a écrire une ligne dans un fichier csv et le créer si il n'existe pas.
+- print_csv : qui consiste a lire un fichier csv avec sont chemin d'accès passer en paramètre.
+- merge_csv : qui consiste a récupérer tout les fichier csv du dossier ``CSV/`` (si celui-ci n'existe pas le programme renvera une erreur et de même si il ne contient aucun fichier csv) et les fusionnes en un seul dans le fichier ``merged_csv/merge.csv`` si le dossier ou le fichier n'existe pas ils seront créer par le programme.
+- write_option() qui s'occupe de prompt l'utilisateur et gère les choix de celui-ci.
+- sort_csv() qui consiste a trier le fichier ``merge.csv`` sur le colonne choisie et a creer ou non un fichier avec le tri effectuer.
+- what_to_do() qui consiste a utiliser argparse pour choisir quoi faire au lancement du script (les choix sont : read, write, merge, sort).
 
 # Rapport sur l'utilisation de l'IA
 
