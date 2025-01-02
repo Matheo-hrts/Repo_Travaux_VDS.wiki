@@ -8,7 +8,7 @@ Le script est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/b
 
 Le README.md est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/Script_perso/README.md)
 
-# SMART
+# Fonctionnalité
 
 Ce code consiste en un cours programme qui a pour but de pouvoir lire/écrire/fusionner/trier des fichier CSV pour ce faire une classe ``file_csv()`` a été créer avec plusieurs méthode chacunes faisant une des actions mentionnée plus tôt et une dernière méthode pour pouvoir choisir ce qu'on compte faire. Les différentes méthodes sont les suivant : 
 
