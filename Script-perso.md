@@ -10,7 +10,7 @@ Le README.md est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VD
 
 # Fonctionnalité
 
-Ce code consiste en un cours programme qui a pour but de pouvoir lire/écrire/fusionner/trier des fichier CSV pour ce faire une classe ``file_csv()`` a été créer avec plusieurs méthode chacunes faisant une des actions mentionnée plus tôt et une dernière méthode pour pouvoir choisir ce qu'on compte faire. Les différentes méthodes sont les suivant : 
+Ce code consiste en un cours programme qui a pour but de pouvoir lire/écrire/fusionner/trier des fichier CSV pour ce faire une classe ``file_csv()`` a été créer avec plusieurs méthode chacunes faisant une des actions mentionnée plus tôt et une dernière méthode pour pouvoir choisir ce qu'on compte faire. Les différentes méthodes sont les suivantes : 
 
 - write_csv : qui consiste a écrire une ligne dans un fichier csv et le créer si il n'existe pas.
 - print_csv : qui consiste a lire un fichier csv avec sont chemin d'accès passer en paramètre.
