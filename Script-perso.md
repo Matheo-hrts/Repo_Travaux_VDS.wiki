@@ -29,4 +29,4 @@ Dans l'ensemble l'aide fournie était plutôt bonne que ce soit pour des bouts d
 
 # Vidéo
 
-La vidéo de démo est disponible [ici (TP07 Fraction demo)](https://youtu.be/U_tE7JU8GRk)
+La vidéo de démo est disponible [ici (Script Perso demo)](https://youtu.be/U_tE7JU8GRk)
