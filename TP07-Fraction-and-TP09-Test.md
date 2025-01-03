@@ -11,7 +11,7 @@
 L'implémentation de la classe fraction est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/TP07_Fraction.py), la totalité des méthodes demandée ont été implémentée et ont été testée, les spécifications ont elles aussi été réalisée. Un simple script pour essayer toutes les méthodes est disponible [ici](https://github.com/Matheo-hrts/Repo_Travaux_VDS/blob/main/Dev/TP07%26TP09_Fraction/main.py).
 
 03/01/2025 :
-La méthode ``__init__()`` et la méthode ``as_mixed_number()`` on été remaniée, d'autre méthodes ont été sensiblement modifiée car dorénavant la forme réduite est implémentée lors de l'initiation.
+La méthode ``__init__()`` et la méthode ``as_mixed_number()`` ont été remaniée, d'autre méthodes ont été sensiblement modifiée car dorénavant la forme réduite est implémentée lors de l'initiation.
 
 # TP09 Test
 
