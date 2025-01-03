@@ -26,3 +26,7 @@ Pour m'épauler dans la construction de ce code j'ai utilisé ChatGPT l'IA LLM d
 Même si le code de celui-ci était fonctionnel je l'ai tout de même remodeler à droite à gauche lorsque je l'ai jugé nécéssaire pour l'adapter a ma vision ou a des fonctionnalité non précisé lors des prompts.
 
 Dans l'ensemble l'aide fournie était plutôt bonne que ce soit pour des bouts de codes ou des explications sur des fonctionnalité un peu floue (comme par exemple l'utilisation de la bibliothèque CSV).
+
+# Vidéo
+
+La vidéo de démo est disponible [ici (TP07 Fraction demo)](https://youtu.be/U_tE7JU8GRk)
