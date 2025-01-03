@@ -13,6 +13,8 @@ L'implémentation de la classe fraction est disponible [ici](https://github.com/
 03/01/2025 :
 La méthode ``__init__()`` et la méthode ``as_mixed_number()`` ont été remaniée, d'autres méthodes ont été sensiblement modifiée car dorénavant la forme réduite est implémentée lors de l'initiation. Les spécifications ont elles aussi été refaites.
 
+La vidéo de démo est diponible [ici](https://youtu.be/U_tE7JU8GRk)
+
 # TP09 Test
 
 Pycharm indique que le code coverage est de 97% ce qui confirme que les tests sont complet comme l'indique le screenshot ci-dessous :
