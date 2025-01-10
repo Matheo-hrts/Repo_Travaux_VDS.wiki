@@ -71,8 +71,7 @@ Cette action affiche le contenu d’un fichier CSV ligne par ligne dans un forma
    - Si le fichier n'existe pas, une exception `FileNotFoundError` est levée.
 
 #### **Cas d’usage :**
-- Vérifier rapidement le contenu d’un fichier CSV.
-- Parcourir et lire des fichiers de données tabulaires.
+- Parcourir et lire des fichiers CSV.
 
 ---
 
@@ -100,7 +99,6 @@ Cette action fusionne tous les fichiers CSV d’un répertoire en un seul fichie
 
 #### **Cas d’usage :**
 - Centraliser des données dispersées dans plusieurs fichiers CSV.
-- Préparer des fichiers pour des analyses ou traitements ultérieurs.
 
 ---
 
@@ -174,10 +172,6 @@ Cette action est le point d'entrée du script. Elle permet de choisir une action
 
 3. **Gestion des erreurs :**
    - Si une action invalide est fournie, affiche un message d'aide.
-
-#### **Cas d’usage :**
-- Simplifier l’utilisation du script via une interface en ligne de commande.
-- Offrir un flux de travail interactif.
 
 ---
 
