@@ -19,14 +19,12 @@ Ce script Python est conçu pour gérer des fichiers CSV via une classe dédiée
 ## **1. Structure générale et modularité**
 Le script est encapsulé dans une **classe unique** (`file_csv`) qui regroupe toutes les fonctionnalités liées aux fichiers CSV. Cela permet une **modularité**, une **réutilisation facile**, et une meilleure lisibilité.
 
-Les fichiers CSV voulant être lu doivent être au format ``name,quantity,price,category``.
-
-Les interactions avec l'utilisateur se feront via des ``input`` en console.
-
 ### **Caractéristiques générales :**
 - **Gestion des erreurs :** Chaque action vérifie les préconditions (fichiers ou dossiers existants, formats valides, etc.) et gère les exceptions courantes (ex. `FileNotFoundError`, `IOError`).
 - **Création automatique de dossiers :** Si un dossier nécessaire (ex. `CSV`, `merged_csv`, `sorted_csv`) n'existe pas, il est créé automatiquement.
 - **Documentation :** Chaque action est documentée avec des préconditions (`PRE`), postconditions (`POST`), et exceptions possibles (`RAISE`).
+- **Format :** Les fichiers CSV voulant être lu doivent être au format ``name,quantity,price,category``.
+- **Interaction :** Les interactions avec l'utilisateur se feront via des ``input`` en console.
 
 ---
 
